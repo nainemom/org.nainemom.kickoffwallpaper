@@ -1,0 +1,7 @@
+{
+    "qt-qml.qmlls.additionalImportPaths": [
+      "/usr/lib/qt6/qml",
+      "/usr/lib/x86_64-linux-gnu/qt6/qml"
+    ],
+    "qt-qml.qmlls.useQmlImportPathEnvVar": true,
+}

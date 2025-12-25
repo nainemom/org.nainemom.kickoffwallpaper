@@ -1,0 +1,20 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Email": "nainemom@gmail.com",
+        "Name": "Amir Momenian"
+      }
+    ],
+    "Description": "Change Your Wallpaper to Kickoff!",
+    "Icon": "preferences-desktop-wallpaper",
+    "Id": "org.nainemom.kickoffwallpaper",
+    "License": "LGPLv2+",
+    "Name": "Kickoff Wallpaper",
+    "Website": "https://github.com/nainemom/plasma-kickoff-wallpaper/"
+  },
+  "Keywords": "html;wallpaper;web",
+  "X-KDE-ParentApp": "org.kde.plasmashell",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "KPackageStructure": "Plasma/Wallpaper"
+}
