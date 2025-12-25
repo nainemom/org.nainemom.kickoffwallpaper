@@ -6,9 +6,16 @@ import "lib" as Lib
 
 WallpaperItem {
     id: root
+    property string wallpaper: root.configuration.Wallpaper
+
 
     Component.onCompleted: {
       settingsButton.forceActiveFocus()
+    }
+
+    Image {
+      source: wallpaper
+      anchors.fill: parent
     }
 
     Lib.Command {
