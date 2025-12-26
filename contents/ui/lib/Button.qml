@@ -17,16 +17,25 @@ Button {
     
     clip: true
 
-    
+    focus: true
+    activeFocusOnTab: true
+    Keys.onPressed: function(event) {
+      if (event.key === Qt.Key_Return ||
+        event.key === Qt.Key_Enter ||
+        event.key === Qt.Key_Space) {
+        event.accepted = true;
+        clicked()
+      }
+    }
 
     background: Rectangle {
-        anchors.fill: button
-        radius: button.size === "lg" ? 16 : 12
-        color: button.activeFocus ? Qt.rgba(PlasmaCore.Theme.highlightColor.r, PlasmaCore.Theme.highlightColor.g, PlasmaCore.Theme.highlightColor.b, 0.3) : PlasmaCore.Theme.buttonBackgroundColor
-        border.color: button.activeFocus ? PlasmaCore.Theme.highlightColor : "transparent"
-        border.width: button.size === "lg" ? 3 : 2
+      anchors.fill: button
+      radius: button.size === "lg" ? 16 : 12
+      color: Qt.rgba(PlasmaCore.Theme.backgroundColor.r, PlasmaCore.Theme.backgroundColor.g, PlasmaCore.Theme.backgroundColor.b, button.activeFocus ? 0.6 : 0.4)
+      border.color: button.activeFocus ? PlasmaCore.Theme.highlightColor : "transparent"
+      border.width: button.size === "lg" ? 3 : 2
 
-        Behavior on border.color { ColorAnimation { duration: 75; easing.type: Easing.Linear } }
+      Behavior on border.color { ColorAnimation { duration: 75; easing.type: Easing.Linear } }
     }
 
 
