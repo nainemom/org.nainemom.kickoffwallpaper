@@ -18,7 +18,7 @@ Rectangle {
     ColumnLayout {
       id: cols
       anchors.fill: parent
-      spacing: 32
+      spacing: 48
       // Children
     }
   }
