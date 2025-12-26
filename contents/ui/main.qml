@@ -10,7 +10,7 @@ WallpaperItem {
 
 
     Component.onCompleted: {
-      settingsButton.forceActiveFocus()
+      apps.forceActiveFocus()
     }
 
     Image {
@@ -32,7 +32,7 @@ WallpaperItem {
 
           Lib.User {
             text: "Hello " + this.user.fullName
-            font.pixelSize: 32
+            font.pixelSize: 36
           }
 
           Item {
@@ -67,7 +67,7 @@ WallpaperItem {
           }
 
           Lib.Clock {
-            font.pixelSize: 22
+            font.pixelSize: 28
           }
       }
 
