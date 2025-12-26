@@ -27,7 +27,6 @@ WallpaperItem {
     }
 
     Lib.Columns {
-
       Lib.NormalRow {
           id: statusBar
 
@@ -76,7 +75,6 @@ WallpaperItem {
       Lib.ScorllableRow {
         id: apps
 
-
         onFocusChanged: {
           if (focus)
             repeater.itemAt(0).forceActiveFocus()
@@ -100,6 +98,10 @@ WallpaperItem {
 
             onActiveFocusChanged: {
               apps.scrollTo(this.x - (apps.width / 2) + (this.width / 2))
+            }
+
+            onClicked: {
+              favoriteApps.data.trigger(index, null, null)
             }
           }
         }
