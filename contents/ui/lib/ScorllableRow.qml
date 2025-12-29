@@ -5,15 +5,13 @@ import QtQuick.Layouts 1.15
 
 ScrollView {
   id: scroll
-
   default property alias content: row.data
-  Layout.fillWidth: true
   clip: true
-
-  ScrollBar.horizontal.policy: ScrollBar.AlwaysOff
-
   focus: false
   focusPolicy: Qt.NoFocus
+  Layout.fillWidth: true
+  ScrollBar.horizontal.policy: ScrollBar.AsNeeded
+  ScrollBar.horizontal.interactive: false
   
   function scrollTo(x) {
     const maxScroll = scroll.contentWidth - scroll.width;
@@ -32,7 +30,7 @@ ScrollView {
 
   RowLayout {
     id: row
-    spacing: 16        
+    spacing: 16
   }
 }
 

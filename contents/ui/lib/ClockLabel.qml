@@ -3,13 +3,12 @@ import QtQuick.Controls
 
 Label {
   property string format: "hh:mm"
+  id: time
+  text: getTime()
 
   function getTime() {
     return Qt.formatTime(new Date(), format);
   }
-
-  id: time
-  text: getTime()
 
   Timer {
     interval: 1000

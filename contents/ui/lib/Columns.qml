@@ -4,7 +4,6 @@ import QtQuick.Layouts 1.15
 
 Rectangle {
   default property alias content: cols.data
-
   color: "transparent"
   anchors.fill: parent
   clip: true
@@ -19,7 +18,6 @@ Rectangle {
       id: cols
       anchors.fill: parent
       spacing: 48
-      // Children
     }
   }
 }

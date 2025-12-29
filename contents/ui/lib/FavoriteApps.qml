@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Controls 2
 import org.kde.plasma.plasmoid
 import org.kde.plasma.private.kicker as Kicker
 

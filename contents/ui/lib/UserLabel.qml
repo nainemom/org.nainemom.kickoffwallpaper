@@ -7,9 +7,7 @@ Label {
 
   id: label
   text: user.fullName
-
   KCoreAddons.KUser {
     id: user
   }
-  
 }
